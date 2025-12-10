@@ -1,0 +1,49 @@
+*{ 
+    box-sizing:border-box; 
+} 
+ 
+body{ 
+    margin: 0; 
+} 
+ 
+header{ 
+    background-color: rgb(206, 182, 233); 
+    text-align:center; 
+    padding: 25px; 
+} 
+ 
+.navbar{ 
+    background-color: rgb(70, 68, 55) ; 
+} 
+ 
+aside{ 
+    width:20%; 
+    float:left; 
+    padding:10px; 
+} 
+ 
+section{ 
+    width:40%; 
+    float:left; 
+    padding:10px; 
+} 
+ 
+article{ 
+    border:2px solid; 
+    width:40%; 
+    float:left; 
+    padding:10px; 
+} 
+ 
+footer{ 
+    display:block; 
+    clear:both; 
+    background-color: rgb(147, 106, 153); 
+    text-align:center; 
+    padding: 25px; 
+} 
+ 
+@media screen and (max-width:600px) 
+aside, section, article{ 
+width:100% 
+} 
